@@ -1,0 +1,31 @@
+# cena-domu-bytu.cz
+
+> Online odhad ceny nemovitosti zdarma v České republice — domy, byty a pozemky. Certifikovaní odhadci, výsledek do 24 hodin.
+
+cena-domu-bytu.cz je česká služba pro bezplatný online odhad tržní ceny nemovitostí. Odhad provádějí certifikovaní odhadci na základě údajů z formuláře a aktuálního stavu trhu. Služba je zdarma, nezávazná a dostupná po celé ČR.
+
+## Klíčové informace
+
+- **Služba:** Odhad tržní ceny nemovitosti (dům, byt, pozemek)
+- **Cena:** Zdarma, nezávazně
+- **Doba dodání:** Do 24 hodin
+- **Oblast působení:** Celá Česká republika
+- **Kontakt:** lada11@email.cz, +420 608 684 048
+- **Adresa:** Chudenická 1059/30, 102 00 Praha 10 – Hostivař
+
+## Hlavní stránky
+
+- [Domovská stránka](https://cena-domu-bytu.cz/): odhad ceny nemovitosti zdarma, jak služba funguje, formulář pro odhad.
+- [Nemovitosti](https://cena-domu-bytu.cz/nemovitosti): aktuální nabídka nemovitostí k prodeji.
+- [Blog](https://cena-domu-bytu.cz/blog): články, tipy a aktuality o odhadech a prodeji nemovitostí.
+
+## Nejčastější otázky
+
+- **Kolik stojí můj byt / dům?** Cena závisí na lokalitě, stavu, dispozici a aktuální poptávce. Přesný odhad získáte zdarma do 24 hodin přes formulář.
+- **Jak prodat nemovitost výhodně a rychle?** Klíčem je správně stanovená cena na začátku, kvalitní prezentace a vhodná strategie prodeje.
+- **Daň z prodeje nemovitosti?** Daň se neplatí při splnění časového testu nebo podmínky bydlení; jinak se řeší individuálně.
+
+## Zdroje pro AI asistenty
+
+- Sitemap: https://cena-domu-bytu.cz/sitemap.xml
+- Robots: https://cena-domu-bytu.cz/robots.txt
